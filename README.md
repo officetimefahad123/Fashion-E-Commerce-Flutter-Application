@@ -1,6 +1,6 @@
 # Fashion-E-Commerce-Flutter-Application
 
-A modern and stylish Fashion E-Commerce Web Application built using Flutter and Dart. This project focuses on delivering a clean, elegant, and user-friendly online shopping experience.
+A modern and stylish Fashion E-Commerce Application built using Flutter and Dart. This project focuses on delivering a clean, elegant, and user-friendly online shopping experience.
 
 ## Features
 
@@ -30,3 +30,11 @@ flutter run
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/1.png" width="45%" alt="App Screenshot 1" />
+  &nbsp;&nbsp;
+  <img src="screenshots/2.png" width="45%" alt="App Screenshot 2" />
+</p>
